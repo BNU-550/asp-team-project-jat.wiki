@@ -1,6 +1,0 @@
-# Background 
-
-# Features
-Main Features: 
-1. Three page web application including a welcoming homepage, a dedicated page list products and a shopping cart.
-2.  
