@@ -10,7 +10,7 @@ This project will be created following the four basic database operations: CREAT
 4. Homepage welcomes the user with messages and images.
 5. Listing uses the operation **READ**. This page retrieves data from the database and displays it to the costumer.
 6. Listing has a button to add the pretended amount of products to the shopping cart.
-7. The Shopping Cart has the option to remove a product from an order.
+7. The Shopping Cart has the option to remove products from an order.
 
 **Potential Features:**
 1. Login system with different levels of permission.
