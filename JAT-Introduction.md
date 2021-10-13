@@ -23,6 +23,10 @@ An additional opportunity we have for our project is to create a Buy & Sell sect
 
 We also planned on having a membership card that will provide users with an account that they could receive discounts on and new brand deals and more. The membership would offer a reward system for the users. By using our services, it will give users reward points or discounts and the more users use our services the more rewards they could receive. Having this feature could provide the reason for the user to use our services and bring more customers through referrals which will offer a reward to both end users. 
 
+Potential Homepage Motto:-
+1. Created by the students, made for the students, used by the students.
+2. 
+
 
 # Features
 This project will be created following the four basic database operations: CREATE, READ, UPDATE, DELETE. These operations are commonly known as CRUD.
