@@ -39,6 +39,10 @@ This project will be created following the four basic database operations: CREAT
 5. Listing uses the operation **READ**. This page retrieves data from the database and displays it to the costumer.
 6. Listing has a button to add the pretended amount of products to the shopping cart.
 7. The Shopping Cart has the option to remove products from an order.
+8. Providing an Accommodation searching service for students or other users
+9. Selling bundles of products depending on category such as kitchen, bathroom and more  
+10. Provide a selling and purchasing page for users to sell or purchase their owned items for reuse. 
+11. provide a job finding service part time or full time.
 
 **Potential Features:**
 1. Login system with different levels of permission.
