@@ -12,8 +12,8 @@ Thank you
 * Remove items from the Shopping cart or add items to the shopping cart.
 * Database needs to be updated regularly preferably after each purchase.
 * Website should include at least a HomePage, Products/Deals Page, About Us page.
-* Sellers(Brand deal Sponsors) will have access to **Stock Control**.
-* Stock Control used by Staff/Brand deal Sponsors is a singular interface where the user can **CREATE, UPDATE and DELETE** Products on the database. Stock Control access is limited to the Staff and the brand deal sponsors.
+* Sellers (Brand deal Sponsors) will have access to **Stock Control**.
+* Stock Control used by Staff/ Brand deal Sponsors is a singular interface where the user can **CREATE, UPDATE and DELETE** Products on the database. Stock Control access is limited to the Staff and the brand deal sponsors.
 * Customers have access to the homepage, listing and shopping cart.
 
 
