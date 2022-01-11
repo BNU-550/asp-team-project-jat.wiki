@@ -45,7 +45,7 @@ This project will be created following the four basic database operations: CREAT
 
 ### Summary
 
-Currently our features are limited but additional features will be included during the maintenance of the website. As mentioned in the Background our website will have multiple services targeted to university students to make shopping for students much easier and much cheaper for the student. 
+Currently our features are limited but additional features will be included during the maintenance of the website. The maintenance will include bug fixes, performance fixes and other necessary fixes.  As mentioned in the Background our website will have multiple services targeted to university students to make shopping for students much easier and much cheaper for the student. 
 
 
 
