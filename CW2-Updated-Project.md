@@ -2,6 +2,8 @@
 Timmy when u can see wag1 with this thing. please please pleasepleasepleasepleaseplease
 please please please please please please. :)
 
+Thank you
+
 
 
 ### List of Requirements
@@ -10,6 +12,9 @@ please please please please please please. :)
 * Remove items from the Shopping cart or add items to the shopping cart.
 * Database needs to be updated regularly preferably after each purchase.
 * Website should include at least a HomePage, Products/Deals Page, About Us page.
+* Sellers(Brand deal Sponsors) will have access to **Stock Control**.
+* Stock Control used by Staff/Brand deal Sponsors is a singular interface where the user can **CREATE, UPDATE and DELETE** Products on the database. Stock Control access is limited to the Staff and the brand deal sponsors.
+* Customers have access to the homepage, listing and shopping cart.
 
 
 **Non-Functional Requirements**
@@ -21,7 +26,7 @@ please please please please please please. :)
 
 
 
-# Features
+# Current Features
 This project will be created following the four basic database operations: CREATE, READ, UPDATE, DELETE. These operations are commonly known as CRUD.
 
 **Main Features:**
@@ -37,6 +42,10 @@ This project will be created following the four basic database operations: CREAT
 1. Login system with different levels of permission.
 2. Dynamic homepage.
 
+
+### Summary
+
+Currently our features are limited but additional features will be included during the maintenance of the website. As mentioned in the Background our website will have multiple services targeted to university students to make shopping for students much easier and much cheaper for the student. 
 
 
 
